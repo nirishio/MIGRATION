@@ -1,0 +1,17 @@
+{
+    "state": "staged",
+    "bootloader": {
+        "file": "BL_3.2.0.0.BIN",
+        "size": 78008,
+        "crc32": 1505638832
+    },
+    "rollback": {
+        "file": "3.1.6.3.bin",
+        "version": "3.1.6.3"
+    },
+    "scenario": "SCENARIO.NEW",
+    "moveToUpdates": [
+        "LTEESP32.BIN",
+        "LTEESPS3.BIN"
+    ]
+}

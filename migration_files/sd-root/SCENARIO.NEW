@@ -1,0 +1,26 @@
+{
+    "scenarioVersion": "MIG-1",
+    "updateSteps": [
+        {
+            "updateDeviceName": "LTE module",
+            "fileName": "LTEESPS3.BIN",
+            "minimumRequiredVersion": "0.0.0.0",
+            "updateStatus": 0,
+            "allowSkip": true
+        },
+        {
+            "updateDeviceName": "LTE module",
+            "fileName": "LTEESP32.BIN",
+            "minimumRequiredVersion": "0.0.0.0",
+            "updateStatus": 0,
+            "allowSkip": true
+        },
+        {
+            "updateDeviceName": "LTE DS module",
+            "fileName": "LTEESPS3.BIN",
+            "minimumRequiredVersion": "0.0.0.0",
+            "updateStatus": 0,
+            "allowSkip": true
+        }
+    ]
+}
