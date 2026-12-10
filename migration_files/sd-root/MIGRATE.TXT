@@ -6,8 +6,8 @@
         "crc32": 1505638832
     },
     "rollback": {
-        "file": "3.1.6.3.bin",
-        "version": "3.1.6.3"
+        "file": "3.1.7.3.bin",
+        "version": "3.1.7.3"
     },
     "scenario": "SCENARIO.NEW",
     "moveToUpdates": [
